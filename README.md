@@ -1,73 +1,45 @@
-# Hi, I'm Ponlapat Subsaenudom  
+# Hi, I'm Ponlapat 👋
 
-🎯 **Aspiring Data Engineer | Full-Stack Developer**  
+**Data Engineer** · ICT @ Mahidol University (graduating Dec 2026) · Nonthaburi, Thailand
 
----
+I build data pipelines, migrations and the backend systems around them. Right now I'm a Data Engineer Intern, moving an enterprise's fixed-asset data from SAP to Odoo.
 
-## 🧠 About Me  
-My name is Ponlapat Subsaenudom, and I am passionate about data engineering, creating efficient systems for storing, processing, and analyzing data.  
-I enjoy exploring new database tools, building backend systems, and integrating data pipelines with modern technologies.  
-I am fluent in both **Thai** and **English**.
-
-📍 **This year’s goal:** Explore more database technologies and gain real-world experience in the **database field**.  
-
-📧 **Reach me at:** [psubsaenudom@gmail.com](mailto:psubsaenudom@gmail.com)
+📧 [psubsaenudom@gmail.com](mailto:psubsaenudom@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/ponlapat-subsaenudom-494624394/)
 
 ---
 
-## 🧩 Tech Stack  
+## 💼 Experience
 
-**🗄️ Data**  
-- Primary: MySQL  
-- Comfortable: MySQL  
-- Exploring: Elasticsearch  
+**Data Engineer Intern, Enterprise Computer System** · *Sep 2026 – present*
+- SAP → Odoo fixed-asset data migration: field mapping, transformation and source-data preparation in Python
+- REST/JSON integration and testing across the Purchase Requisition, Asset, Purchase Order, Goods Receipt and e-Invoice modules
 
-**💻 Programming**  
-- Primary: Python, HTML, JavaScript  
-- Comfortable: C, Java, CSS  
-- Exploring: Node.js, Dart  
+**Developer Intern, Go Digit** · *Feb – Jul 2026*
+- Multi-tenant SaaS AI Gateway built with Next.js, MongoDB and Keycloak, including role-based access control
+- GitLab CI/CD pipelines and Docker Compose deployments over SSH
 
 ---
 
-## 💻 Tools & Technologies  
-- **Databases:** MySQL, PostgreSQL, Elasticsearch *(learning)*  
-- **Languages:** Python, JavaScript, Dart, C, Java, TypeScript
-- **Web Development:** HTML, CSS, Node.js, Express, Flask, FastAPI, Next.js
-- **Libraries/Frameworks:** Express.js  
-- **Others:** Git, REST APIs  
+## 🚀 Projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [YuedLeaw: T-shirt design store](https://github.com/PonlapatSSS/Clothing-Design-and-Customization-Website) | Full-stack e-commerce site with a REST API, a MySQL schema and image uploads | Node.js, Express, MySQL |
+| [Financial Management System](https://github.com/saahil-bh/financial-management-system) | Quotation, invoice and receipt workflow with approvals and LINE/email notifications. I was the back-end and database developer | FastAPI, PostgreSQL, Supabase, Next.js |
+| [Movie Sentiment Analysis](https://github.com/PonlapatSSS/Movie-Sentiment-Analysis) | Review sentiment classifier (87.5% accuracy) combined with an OS process-swapping simulation | Python, scikit-learn |
 
 ---
 
-## 🚀 University Projects  
+## 🧰 Tech stack
 
-### 🧵 1. [Clothing Design & Customization Website](https://github.com/PonlapatSSS/Clothing-Design-and-Customization-Website)  
-A full-stack web application that allows users to design and customize clothing.  
-- **Role:** Front-End, Back-End, and SQL Query Developer  
-- **Tech Used:** HTML, CSS, JavaScript, Node.js, Express, SQL  
-- Designed UI, Developed backend server, and wrote database queries.
-
----
-
-### 🎬 2. [Movie Sentiment Analysis with Process Swapping Simulation](https://github.com/PonlapatSSS/Movie-Sentiment-Analysis)  
-A machine learning project that analyzes movie reviews and predicts sentiment.  
-- **Tech Used:** Python, scikit-learn, Logistic Regression  
-- **Accuracy:** 87.5%
-
-### 💲 3. [Financial Management System](https://github.com/saahil-bh/financial-management-system)  
-A full-stack financial management system that allows users to create quotations, invoices, and receipts, which are sent notifications via line and email after the admin approves.
-- **Role:** Back-End and Database Developer
-- **Tech Used:** TypeScript, Next.js, Python(FastAPI), PostgreSQL, Supabase, JWT
-- Develop a back-end server, connect the server to Supabase, and fetch the client-server API.
+**Data:** SQL · Python · Pandas · Power BI · data modelling (star schema)
+**Databases:** PostgreSQL · MySQL · MongoDB
+**Backend & APIs:** FastAPI · Flask · Node.js · Express · Next.js · REST
+**DevOps:** Git · GitLab CI/CD · Docker · Docker Compose · Keycloak
+**Languages:** Python · SQL · TypeScript · JavaScript · Java · C
 
 ---
 
-## 📈 Current Focus  
-- Expanding database knowledge beyond relational systems  
-- Hands-on with **Elasticsearch** and **data indexing concepts**  
-- Building small data projects to strengthen **data pipeline** skills  
+## 📈 Currently learning
 
----
-
-## 💬 Let’s Connect!  
-I'm always open to discussing data, backend systems, or new database tools.  
-📧 [psubsaenudom@gmail.com](mailto:psubsaenudom@gmail.com)
+Workflow orchestration and cloud data warehousing, and building small end-to-end pipeline projects to put on here.
