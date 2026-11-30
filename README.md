@@ -24,7 +24,7 @@ I build data pipelines, migrations and the backend systems around them. Right no
 
 | Project | What it is | Stack |
 |---|---|---|
-| [YuedLeaw: T-shirt design store](https://github.com/PonlapatSSS/Clothing-Design-and-Customization-Website) | Full-stack e-commerce site with a REST API, a MySQL schema and image uploads | Node.js, Express, MySQL |
+| [YuedLeaw: T-shirt design store](https://github.com/PonlapatSSS/Clothing-Design-and-Customization-Website) | Full-stack e-commerce site: 16-table MySQL schema with 13 triggers for cart totals, orders and audit logs, and an Express REST API | Node.js, Express, MySQL |
 | [Financial Management System](https://github.com/saahil-bh/financial-management-system) | Quotation, invoice and receipt workflow with approvals and LINE/email notifications. I was the back-end and database developer | FastAPI, PostgreSQL, Supabase, Next.js |
 | [Movie Sentiment Analysis](https://github.com/PonlapatSSS/Movie-Sentiment-Analysis) | Review sentiment classifier (87.5% accuracy) combined with an OS process-swapping simulation | Python, scikit-learn |
 
