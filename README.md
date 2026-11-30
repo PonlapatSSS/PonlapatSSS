@@ -32,11 +32,11 @@ I build data pipelines, migrations and the backend systems around them. Right no
 
 ## 🧰 Tech stack
 
-**Data:** SQL · Python · Pandas · Power BI · data modelling (star schema)
-**Databases:** PostgreSQL · MySQL · MongoDB
-**Backend & APIs:** FastAPI · Flask · Node.js · Express · Next.js · REST
-**DevOps:** Git · GitLab CI/CD · Docker · Docker Compose · Keycloak
-**Languages:** Python · SQL · TypeScript · JavaScript · Java · C
+- **Data:** SQL · Python · Pandas · Power BI · data modelling (star schema)
+- **Databases:** PostgreSQL · MySQL · MongoDB
+- **Backend & APIs:** FastAPI · Flask · Node.js · Express · Next.js · REST
+- **DevOps:** Git · GitLab CI/CD · Docker · Docker Compose · Keycloak
+- **Languages:** Python · SQL · TypeScript · JavaScript · Java · C
 
 ---
 
